@@ -16,9 +16,14 @@ sudo apt install python3 pip
 sudo apt install -y build-essential libssl-dev libffi-dev python3-dev
 </pre></code>
 
-<p> VirtualEnv </p>
+<p> Para instalar e ativar o VirtualEnv </p>
 
 <pre><code>sudo pip3 install virtualenv 
 virtualenv env
-source env/bin/activate</pre></code> necessário para ativar o ambiente virtual
-<p> 
+source env/bin/activate</pre></code> 
+
+<p>Para instalar o Flask</p>
+
+<pre><code>
+flask flask-sqlalchemy
+</pre></code>
