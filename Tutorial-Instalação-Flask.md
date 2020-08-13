@@ -24,6 +24,5 @@ source env/bin/activate</pre></code>
 
 <p>Para instalar o Flask</p>
 
-<pre><code>
-flask flask-sqlalchemy
+<pre><code>flask flask-sqlalchemy
 </pre></code>
