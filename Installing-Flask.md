@@ -10,12 +10,12 @@ To find out which version is installed:
 
 Create an enviroment and activate it: 
 
-`pip3 install virtualenv`
+`pip3 install virtualenv` 
 
 `source env/bin/activate`
 
 How to install the requirements:
 
-`pip3 install flask flask-sqlalchemy`
+`pip3 install flask flask-sqlalchemy` or `pip install Flask`
 
 
