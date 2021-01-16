@@ -1,6 +1,6 @@
 # How to install Python 3.6 + PIP + virtualenv:
 
-Flask supports Python 3.5 # and newer, Python 2.7, and PyP
+Flask supports Python 3.6 and newer, Python 2.7, and PyP
 
 On ubuntu 20.04 Python is already installed.
 
